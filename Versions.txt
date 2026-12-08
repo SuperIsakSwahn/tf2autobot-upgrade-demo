@@ -547,3 +547,5 @@ Fixed inventoryValues always valuing unpriced scrapweapons at 1/2 scrap, so that
 Fixed trade summaries using the asset id instead of the sku to build the pricedb link after an asset id trade
 
 Added miscSettings.autoAddHVItems which automatically adds spelled/og gifted items so they don't stay at the usual low price and get taken from sharks
+
+Minor bug fixes
